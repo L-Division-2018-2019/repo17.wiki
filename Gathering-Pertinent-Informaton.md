@@ -62,3 +62,7 @@ https://www.youtube.com/watch?v=r3qf05HkfT8
 
 
                                              ## Components and sub-components used
+
+![capture](https://user-images.githubusercontent.com/46929651/51988442-b0388a80-24ca-11e9-8924-f79bb77e83c6.PNG)
+
+                                             **Table 1**
