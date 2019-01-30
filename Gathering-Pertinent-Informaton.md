@@ -8,7 +8,7 @@
 ![](http://www.briarpress.org/?q=system/files/Screen%20shot%202012-01-08%20at%202.38.03%20PM.png)
                             fig.1
 
-**In 1990's the technology was not so upgraded.We know that gulliotines were used to behead a criminal in medieval period  in some kingdoms.The same type of mechanism is used here, a sharp and strong blade is used to cut the paper.now also they are used in several government offices,stationaries... etc.they are favourable for large stack of papers and for a clean cut.**
+**In 1990's the technology was not so upgraded.We know that gulliotines were used to behead a criminal in medieval period  in some kingdoms.The same type of mechanism is used here, a sharp and strong blade is used to cut the paper.now also they are used in several government offices,stationaries etc,they are favourable for large stack of papers and for a clean cut.**
 
 ## 2.2000's Semi Automatic Paper Cutting Machine
 
