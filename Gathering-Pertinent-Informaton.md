@@ -1,7 +1,7 @@
 ## NEED STATEMENT : Paper cutting machine
-****PROBLEM DEFINITION-This problem requires the ideal need of cutting the paper. The paper cutting machine or the robot is in need to be developed such that it works mainly on commands. This automaton should cut the paper of thickness upto 0.06mm and to the required length. It should also receive one paper at a time. When the paper is received it should be capable of sensing it and cut the paper according to the measurement and geometry.****
+****PROBLEM DEFINITION-Design a paper cutting machine which mainly works on the command given by the customer. This automaton should cut the paper of 210*297(A4 sheet)length,breadth and thickness upto 0.06mm . It should receive only one paper at a time. When the paper is received it should be capable of sensing it and cut the paper according to the measurement and geometry.****
 ## INTRODUCTION:
- We beginners want to make and explore  automatic paper cutting machine so called paper cutting robot. Scissors are used for simple paper cutting, but it becomes troublesome when it comes to complex paper cuttings, and when there are many paper to cut. So this problem can be resolved by making a robot which can cut papers according to our need. This robot uses the laser technique to cut the paper in various designs. This technique reduces the man work and speed of cutting. This unique method of laser cutting works by directing the output of a high power laser most commonly through optics and CNC[Computer Numerical Control].[1]
+ We beginners want to make and explore  automatic paper cutting machine so called paper cutting robot. Scissors are used for simple paper cutting, but it becomes troublesome when it comes to complex paper cuttings, and when there are many paper to cut. So this problem can be resolved by making a robot which can cut papers according to our need. This robot uses the laser technique to cut the paper in various designs. This technique reduces the man work and speed of cutting. This unique method of laser cutting works, by directing the output of a high power laser most commonly through optics and CNC[Computer Numerical Control].[1]
   
 ## Solutions
 
@@ -11,6 +11,7 @@
 
 **In 1990's the technology was not so upgraded.We know that gulliotines were used to behead a criminal in medieval period  in some kingdoms.The same type of mechanism is used here, a sharp and strong blade is used to cut the paper.now also they are used in several government offices,stationaries etc,they are favourable for large stack of papers and for a clean cut.**
 
+Link=http://www.briarpress.org/28882
 ## 2.2000's Semi Automatic Paper Cutting Machine
 
 ![](https://4.imimg.com/data4/CU/LE/MY-4048145/semi-automatic-paper-cutting-machine-500x500.jpg)
@@ -27,6 +28,7 @@
 **Paper cutting guillotines are used to cut stacks of paper or cardboard.This one is same as the 1st one but it is motor driven. Guillotines have a clamp that secures the paper in a stack, and a back gauge to control the position of the cut by positioning the stack. Similar to the action of scissors, the blade shears the paper, starting at one side of the stack.**
 **Because the stack of paper is usually a few centimetres high, safety systems on the operator’s side of the guillotine will not necessarily isolate the clamp and blade hazards. However, other safety precautions can be put in place.**
 
+Link=https://worksafe.govt.nz/topic-and-industry/machinery/safe-working-with-printing-machinery/paper-cutting-guillotines/
 ## 4.Die Cutting Machine (Manual)[3]
 
 ![](https://www.smarthome.guide/wp-content/uploads/2018/08/Brother-ScanNCut2-Home-and-Hobby-Cutting-Machine-min.jpg)
@@ -39,6 +41,7 @@
 
 **Some die cut machines can cut a variety of materials. While one model may only be able to handle paper, a different model may be able to cut materials such as fabric, felt, foam, rubber, and paper.**
 
+link=https://personaldiecutting.com/introduction-to-die-cutting/
 ## 5.Mini Laser paper Cutter
 
 ![](https://hackadaycom.files.wordpress.com/2014/03/lasercutter.jpg?w=800&h=349)
@@ -48,7 +51,7 @@
 **This a laser based paper cutting machine.Its movement is along two axes x and y.for the movement they are using CDROM mechanism.It is using Arduino Duemilanove + GRBL (0.8c) + 100mW blue/ violet lazer with external battery power supply (5V)**
 **it can cut papers,carve on wood..etc .CDROM has two stepper motor one to move along x axis and another along y.**
 
-
+Link=https://www.instructables.com/id/Arduino-3-axis-Mini-Lazer-Paper-Cutter/
 ## DIY projects[4]
 
 ### 1.Arduino based paper cutting machine
