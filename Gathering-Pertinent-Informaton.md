@@ -3,7 +3,7 @@
 ## INTRODUCTION:
  We beginners want to make and explore  automatic paper cutting machine so called paper cutting robot. Scissors are used for simple paper cutting, but it becomes troublesome when it comes to complex paper cuttings, and when there are many paper to cut. So this problem can be resolved by making a robot which can cut papers according to our need. This robot uses the laser technique to cut the paper in various designs. This technique reduces the man work and speed of cutting. This unique method of laser cutting works by directing the output of a high power laser most commonly through optics and CNC[Computer Numerical Control].[1]
   
-## Solutions
+## Solutions[2]
 
 ### 1.Early 1900's  Guillotine Paper Cutter
 ![](http://www.briarpress.org/?q=system/files/Screen%20shot%202012-01-08%20at%202.38.03%20PM.png)
@@ -27,7 +27,7 @@
 **Paper cutting guillotines are used to cut stacks of paper or cardboard.This one is same as the 1st one but it is motor driven. Guillotines have a clamp that secures the paper in a stack, and a back gauge to control the position of the cut by positioning the stack. Similar to the action of scissors, the blade shears the paper, starting at one side of the stack.**
 **Because the stack of paper is usually a few centimetres high, safety systems on the operator’s side of the guillotine will not necessarily isolate the clamp and blade hazards. However, other safety precautions can be put in place.**
 
-## 4.Die Cutting Machine (Manual)
+## 4.Die Cutting Machine (Manual)[3]
 
 ![](https://www.smarthome.guide/wp-content/uploads/2018/08/Brother-ScanNCut2-Home-and-Hobby-Cutting-Machine-min.jpg)
 
@@ -49,7 +49,7 @@
 **it can cut papers,carve on wood..etc .CDROM has two stepper motor one to move along x axis and another along y.**
 
 
-## DIY projects
+## DIY projects[4]
 
 ### 1.Arduino based paper cutting machine
 https://www.youtube.com/results?search_query=+diy+paper+cutting+machine
@@ -74,6 +74,7 @@ The direct solution for this problem of paper is ARDUINO DEVICE that cuts the pa
 A user simply inputs the length of paper and the number of strips needed via a series of buttons and a tiny OLED display, and the automated machine does the rest.
 Aurdino Device: It is a micro controller that accepts the codes given by the user and performs according to the user's requirements. It has two ports input port and output port, input port is connected to the devices like laptop or mobile phones and output port is connected to the machine or robot that cuts the paper.
 This machine also works with the help of bluetooth connection.
-When the code is written and compiled, the user can input the required option(measurement or geometry) to be performed. The processing is followed, the output is performed by the output port. 
+When the code is written and compiled, the user can input the required option(measurement or geometry) to be performed. The processing is followed, the output is performed by the output port. ![](https://www.arduino.cc/en/uploads/Main/ArduinoDuemilanove-240.jpg)
+                              fig.5
 
 
