@@ -73,6 +73,6 @@ The direct solution for this problem of paper is ARDUINO DEVICE that cuts the pa
 A user simply inputs the length of paper and the number of strips needed via a series of buttons and a tiny OLED display, and the automated machine does the rest.
 Aurdino Device: It is a micro controller that accepts the codes given by the user and performs according to the user's requirements. It has two ports input port and output port, input port is connected to the devices like laptop or mobile phones and output port is connected to the machine or robot that cuts the paper.
 This machine also works with the help of bluetooth connection.
-When the code is written and compiled, the user can input any required  
+When the code is written and compiled, the user can input the required option(measurement or geometry) to be performed. The processing is followed, the output is performed by the output port. 
 
 
