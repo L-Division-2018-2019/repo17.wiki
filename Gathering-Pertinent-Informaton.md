@@ -51,7 +51,7 @@
 
 ## DIY projects
 
-### 1.Ardueno based paper cutting machine
+### 1.Arduino based paper cutting machine
 https://www.youtube.com/results?search_query=+diy+paper+cutting+machine
 
 
@@ -68,6 +68,11 @@ https://www.youtube.com/watch?v=r3qf05HkfT8
 
                                              Table 1
 
-## Direct solutions available for the need statement 
+## Direct solutions available for the need statement -
+The direct solution for this problem of paper is ARDUINO DEVICE that cuts the paper to the length automatically.
+A user simply inputs the length of paper and the number of strips needed via a series of buttons and a tiny OLED display, and the automated machine does the rest.
+Aurdino Device: It is a micro controller that accepts the codes given by the user and performs according to the user's requirements. It has two ports input port and output port, input port is connected to the devices like laptop or mobile phones and output port is connected to the machine or robot that cuts the paper.
+This machine also works with the help of bluetooth connection.
+When the code is written and compiled, the user can input any required  
 
 
