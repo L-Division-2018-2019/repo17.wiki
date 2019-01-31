@@ -67,6 +67,9 @@ https://www.youtube.com/watch?v=r3qf05HkfT8
 ![capture](https://user-images.githubusercontent.com/46929651/51988442-b0388a80-24ca-11e9-8924-f79bb77e83c6.PNG)
 
                                              Table 1
+A|B|C
+-|-|-
+
 
 ## Direct solutions available for the need statement -
 The direct solution for this problem of paper is ARDUINO DEVICE that cuts the paper to the length automatically.
