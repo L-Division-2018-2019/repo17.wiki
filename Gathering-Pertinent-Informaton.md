@@ -24,9 +24,7 @@
                                        fig.3
 
 **Paper cutting guillotines are used to cut stacks of paper or cardboard.This one is same as the 1st one but it is motor driven. Guillotines have a clamp that secures the paper in a stack, and a back gauge to control the position of the cut by positioning the stack. Similar to the action of scissors, the blade shears the paper, starting at one side of the stack.**
-**Because the stack of paper is usually a few centimetres high, safety systems on the operator’s side of the guillotine will not necessarily isolate the clamp and blade hazards. However, other safety precautions can be put in place.**
-
-Link=https://worksafe.govt.nz/topic-and-industry/machinery/safe-working-with-printing-machinery/paper-cutting-guillotines/
+**Because the stack of paper is usually a few centimetres high, safety systems on the operator’s side of the guillotine will not necessarily isolate the clamp and blade hazards. However, other safety precautions can be put in place.**[4]
 ## 4.Die Cutting Machine (Manual)[3]
 
 ![](https://www.smarthome.guide/wp-content/uploads/2018/08/Brother-ScanNCut2-Home-and-Hobby-Cutting-Machine-min.jpg)
