@@ -76,6 +76,5 @@ When the code is written and compiled, the user can input the required option(me
 ![](https://www.arduino.cc/en/uploads/Main/ArduinoDuemilanove-240.jpg)
 
                               fig.5
-Hence when paper is fed to the machine, machine receives input via input port or bluetooth and output port signals, the machine cuts the paper accordingly to the input.
-Reference: 
+Hence when paper is fed to the machine, machine receives input via input port or bluetooth and output port signals, the machine cuts the paper accordingly to the input.[7]
 
