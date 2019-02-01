@@ -9,7 +9,7 @@
 ![](http://www.briarpress.org/?q=system/files/Screen%20shot%202012-01-08%20at%202.38.03%20PM.png)
                             fig.1
 
-**In 1990's the technology was not so upgraded.We know that gulliotines were used to behead a criminal in medieval period  in some kingdoms.The same type of mechanism is used here, a sharp and strong blade is used to cut the paper.now also they are used in several government offices,stationaries etc,they are favourable for large stack of papers and for a clean cut.**[3]
+**In 1990's the technology was not so upgraded.We know that gulliotines were used to behead a criminal in medieval period  in some kingdoms.The same type of mechanism is used here, a sharp and strong blade is used to cut the paper.now also they are used in several government offices,stationaries etc,they are favourable for large stack of papers and for a clean cut.**[2]
 ## 2.2000's Semi Automatic Paper Cutting Machine
 
 ![](https://4.imimg.com/data4/CU/LE/MY-4048145/semi-automatic-paper-cutting-machine-500x500.jpg)
@@ -35,7 +35,7 @@
 
 **Businesses and teachers will even use them as an aid to construct bulletin boards and create supplies for school room activities for example.**
 
-**Some die cut machines can cut a variety of materials. While one model may only be able to handle paper, a different model may be able to cut materials such as fabric, felt, foam, rubber, and paper.**[5]
+**Some die cut machines can cut a variety of materials. While one model may only be able to handle paper, a different model may be able to cut materials such as fabric, felt, foam, rubber, and paper.**[4]
 
 ## 5.Mini Laser paper Cutter
 
@@ -44,10 +44,10 @@
                         fig.5
 
 **This a laser based paper cutting machine.Its movement is along two axes x and y.for the movement they are using CDROM mechanism.It is using Arduino Duemilanove + GRBL (0.8c) + 100mW blue/ violet lazer with external battery power supply (5V)**
-**it can cut papers,carve on wood..etc .CDROM has two stepper motor one to move along x axis and another along y.**[6]
+**it can cut papers,carve on wood..etc .CDROM has two stepper motor one to move along x axis and another along y.**[5]
 
 
-## DIY projects[4]
+## DIY projects
 
 ### 1.Arduino based paper cutting machine
 https://www.youtube.com/results?search_query=+diy+paper+cutting+machine
@@ -76,5 +76,5 @@ When the code is written and compiled, the user can input the required option(me
 ![](https://www.arduino.cc/en/uploads/Main/ArduinoDuemilanove-240.jpg)
 
                               fig.5
-Hence when paper is fed to the machine, machine receives input via input port or bluetooth and output port signals, the machine cuts the paper accordingly to the input.[7]
+Hence when paper is fed to the machine, machine receives input via input port or bluetooth and output port signals, the machine cuts the paper accordingly to the input.[6]
 
