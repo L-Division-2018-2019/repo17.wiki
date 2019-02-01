@@ -73,8 +73,9 @@ A user simply inputs the length of paper and the number of strips needed via a s
 Aurdino Device: It is a micro controller that accepts the codes given by the user and performs according to the user's requirements. It has two ports input port and output port, input port is connected to the devices like laptop or mobile phones and output port is connected to the machine or robot that cuts the paper.
 This machine also works with the help of bluetooth connection.
 When the code is written and compiled, the user can input the required option(measurement or geometry) to be performed. The processing is followed, the output is performed by the output port. 
+![](https://www.arduino.cc/en/uploads/Main/ArduinoDuemilanove-240.jpg)
+
                               fig.5
 Hence when paper is fed to the machine, machine receives input via input port or bluetooth and output port signals, the machine cuts the paper accordingly to the input.
-Reference: https://blog.arduino.cc/2018/06/15/an-automated-paper-cutter/  
-
+Reference: 
 
