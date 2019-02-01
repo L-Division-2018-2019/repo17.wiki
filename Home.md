@@ -1,6 +1,9 @@
 Welcome to the repo17 wiki!
-* Gathering Pertinent Information.[1]
-* Problem Definition.[2]
+* _Gathering Pertinent Information_
+ https://github.com/L-Division-2018-2019/repo17/wiki/Gathering-Pertinent-Informaton
+
+* _Problem Definition._
+https://github.com/L-Division-2018-2019/repo17/wiki/PROBLEM-DEFINITION
 
 
 
@@ -10,8 +13,8 @@ Welcome to the repo17 wiki!
 
 
 References
-1.
-2. https://github.com/L-Division-2018-2019/repo17/wiki/PROBLEM-DEFINITION
+1
+2. 
 
 
 
