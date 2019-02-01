@@ -1,7 +1,7 @@
 ## NEED STATEMENT : Paper cutting machine
 ****PROBLEM DEFINITION-Design a paper cutting machine which mainly works on the command given by the customer. This automaton should cut the paper of 210X297(A4 sheet)length,breadth and thickness upto 0.06mm . It should receive only one paper at a time. When the paper is received it should be capable of sensing it and cut the paper according to the measurement and geometry.****
 ## INTRODUCTION:
- We beginners want to make and explore  automatic paper cutting machine so called paper cutting robot. Scissors are used for simple paper cutting, but it becomes troublesome when it comes to complex paper cuttings, and when there are many paper to cut. So this problem can be resolved by making a robot which can cut papers according to our need. This robot uses the laser technique to cut the paper in various designs. This technique reduces the man work and speed of cutting. This unique method of laser cutting works, by directing the output of a high power laser most commonly through optics and CNC[Computer Numerical Control].[1]
+ We beginners want to make and explore  automatic paper cutting machine so called paper cutting robot. Scissors are used for simple paper cutting, but it becomes troublesome when it comes to complex paper cuttings, and when there are many paper to cut. So this problem can be resolved by making a robot which can cut papers according to our need. Hence there is a need to develop a machine which uses micro controller such as arduino. It is a open source prototyping platform enabling users to create interactive electronic objects that can sense and control both physically and digitally.[1]  
   
 ## Solutions
 
