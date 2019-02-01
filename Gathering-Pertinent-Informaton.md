@@ -44,9 +44,9 @@
                         fig.5
 
 **This a laser based paper cutting machine.Its movement is along two axes x and y.for the movement they are using CDROM mechanism.It is using Arduino Duemilanove + GRBL (0.8c) + 100mW blue/ violet lazer with external battery power supply (5V)**
-**it can cut papers,carve on wood..etc .CDROM has two stepper motor one to move along x axis and another along y.**
+**it can cut papers,carve on wood..etc .CDROM has two stepper motor one to move along x axis and another along y.**[6]
 
-Link=https://www.instructables.com/id/Arduino-3-axis-Mini-Lazer-Paper-Cutter/
+
 ## DIY projects[4]
 
 ### 1.Arduino based paper cutting machine
