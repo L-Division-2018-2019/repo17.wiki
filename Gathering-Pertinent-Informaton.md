@@ -35,9 +35,8 @@
 
 **Businesses and teachers will even use them as an aid to construct bulletin boards and create supplies for school room activities for example.**
 
-**Some die cut machines can cut a variety of materials. While one model may only be able to handle paper, a different model may be able to cut materials such as fabric, felt, foam, rubber, and paper.**
+**Some die cut machines can cut a variety of materials. While one model may only be able to handle paper, a different model may be able to cut materials such as fabric, felt, foam, rubber, and paper.**[5]
 
-link=https://personaldiecutting.com/introduction-to-die-cutting/
 ## 5.Mini Laser paper Cutter
 
 ![](https://hackadaycom.files.wordpress.com/2014/03/lasercutter.jpg?w=800&h=349)
