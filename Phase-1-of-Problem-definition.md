@@ -10,12 +10,62 @@
 |1.|What should be the size of the paper?|A4|Identify constraint|
 |2.|How should the paper be fed?|Automatically|Objective|
 |3.|How many paper should be fed at a time?|One|Constraint|
-|4.|Should the paper be c according to your requirement?|Yes|Objective|
+|4.|Should the paper be cut according to your requirement?|Yes|Objective|
 |5.|What should be the cost of the machine?|</-4000|Constraint|
 |6.|In what patterns should the paper be cut?|Simple patterns?|Objective|
+|7.|should the machine be portable?|yes|Constrain|
+|8.|Should the machine be interactive?|Yes|objective|
 
 
 ### 1.1 Identify clients objectives
 1. Paper should be fed automatically
 1. Paper should be cut according to the clients requirement.
-1. Machine should be able to cut simple patterns
+1. Machine should be able to cut simple patterns.
+1.Machine should be interactive.
+
+1.2 Prioritize the identified design objectives
+
+|Objectives|Portable|Automatic|Safety|Fast|Score|
+|----------|--------|----|------|----|-----|
+|Portable|****|0|0|1|1|
+|Automatic|1|****|0|1|2|
+|Safety|1|1|****|1|3|
+|Fast|0|0|0|****|0|
+
+### Rank of the objectives according to their importance
+|Order|Objectives|
+|-----|----------|
+|1|Safety|
+|2|Automatic|
+|3|Portable|
+|4|Fast|
+
+Problem definition version 1.1
+
+Design a paper cutting machine which is safe to use and feeds the paper automatically and cut simple patterns.It should have a interactive interface and should be fast in functions.
+
+## 1.2 Identify Constrains
+
+|Sl.No|Constrains|
+|-----|----------|
+|1|Only A4 size sheets should be used|
+|2|Only one paper be cut at one time|
+|3|Cost<=4000|
+|4|It should be portable|
+
+## Problem definition version 1.2
+
+Design a paper cutting machine that cuts only A4 size paper and only one paper should be cut at a time.The cost should be less than /-4000 and should be portable.
+
+## 1.3 Establish functions
+
+|Sl.No|Functions|
+|-----|---------|
+|1|Feeds the  paper|
+|2|Cuts paper|
+|3|Interacts|
+
+
+## Problem definition version 1.3
+
+### Design a paper cutting machine that which is safe to use and automatically feeds the paper only one at a time.A interactive system should be made which cuts simple patterns and only A4(210 x 297)mm size paper should be used.The machine should be portable and the cost should not exceed /-4000.
