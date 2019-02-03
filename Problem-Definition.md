@@ -12,4 +12,4 @@ Problem Defination
 
 1.2-> Design a machine that cuts only one paper at a time and only A4(210 x 297)mm size paper of thickness less than 0.06mm. 
 
- _### PROBLEM DEFINITION-Design a paper cutting machine which mainly works on the command given by the customer. This automaton should cut the paper of 210X297(A4 sheet)length,breadth and thickness upto 0.06mm . It should receive only one paper at a time. When the paper is received it should be capable of sensing it and cut the paper according to the measurement and geometry._
+ # _PROBLEM DEFINITION-Design a paper cutting machine which mainly works on the command given by the customer. This automaton should cut the paper of 210X297(A4 sheet)length,breadth and thickness upto 0.06mm . It should receive only one paper at a time. When the paper is received it should be capable of sensing it and cut the paper according to the measurement and geometry._
