@@ -1,11 +1,12 @@
 ## INTRODUCTION:
  We beginners want to make and explore  automatic paper cutting machine so called paper cutting robot. Scissors are used for simple paper cutting, but it becomes troublesome when it comes to complex paper cuttings, and when there are many paper to cut. So this problem can be resolved by making a robot which can cut papers according to our need. Hence there is a need to develop a machine which uses micro controller such as arduino. It is a open source prototyping platform enabling users to create interactive electronic objects that can sense and control both physically and digitally.[1]  
-  
+
 ## Solutions
 
 ### 1.Early 1900's  Guillotine Paper Cutter
-![](http://www.briarpress.org/?q=system/files/Screen%20shot%202012-01-08%20at%202.38.03%20PM.png)
-                            fig.1 Guillotine Paper Cutter
+![](https://media.bookbindersmuseum.org/media/2016/05/cutter-241x300.jpg)
+                           
+                    fig.1 Guillotine Paper Cutter
 
 **In 1990's the technology was not so upgraded.We know that gulliotines were used to behead a criminal in medieval period  in some kingdoms.The same type of mechanism is used here, a sharp and strong blade is used to cut the paper.now also they are used in several government offices,stationaries etc,they are favourable for large stack of papers and for a clean cut.**[2]
 ## 2.2000's Semi Automatic Paper Cutting Machine
