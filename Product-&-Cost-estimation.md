@@ -21,7 +21,7 @@
 1. Paper should be fed automatically
 1. Paper should be cut according to the clients requirement.
 1. Machine should be able to cut simple patterns.
-1.Machine should be interactive.
+1. Machine should be interactive.
 
 1.2 Prioritize the identified design objectives
 
