@@ -68,4 +68,4 @@ Design a paper cutting machine that cuts only A4 size paper and only one paper s
 
 ## Problem definition version 1.3
 
-### Design a paper cutting machine that which is safe to use and automatically feeds the paper only one at a time.A interactive system should be made which cuts simple patterns and only A4(210 x 297)mm size paper should be used.The machine should be portable and the cost should not exceed /-4000.
+### Design a paper cutting machine that which is safe to use and automatically feeds the paper only one at a time.A interactive system should be made which cuts simple patterns and only A4(210 x 297)mm size paper should be used.The machine should be portable and the cost should not exceed 4000/-.
