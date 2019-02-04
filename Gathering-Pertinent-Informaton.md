@@ -79,6 +79,10 @@ When the code is written and compiled, the user can input the required option(me
  Hence when paper is fed to the machine, machine receives input via input port or bluetooth and output port signals, the machine cuts the paper accordingly to the input.[6]
 
 
+### Cost of the identified components
+
+              Table 2.0
+                
 |Sl.NO|PRODUCT|COST ESTIMATION|
 |-----|-------|---------------|
 |1.|2Pcs Nema 17 stepper motor.|800|
@@ -90,3 +94,5 @@ When the code is written and compiled, the user can input the required option(me
 |7.|Laser|ESTIMATION NEEDED|
 |8.|OLED DISPLAY|300|
 |TOTAL||3960|
+
+          
