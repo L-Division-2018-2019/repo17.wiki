@@ -37,8 +37,8 @@
 |-----|----------|
 |1|Safety|
 |2|Automatic|
-|3|Portable|
-|4|Fast|
+|3|Fast|
+|4|Portable|
 
 Problem definition version 1.1
 
