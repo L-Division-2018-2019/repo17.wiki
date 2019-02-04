@@ -52,10 +52,11 @@ Design a paper cutting machine which is safe to use and feeds the paper automati
 |2|Only one paper be cut at one time|
 |3|Cost<=4000|
 |4|It should be portable|
+|5|Run time should not exceed above 2 hours|
 
 ## Problem definition version 1.2
 
-Design a paper cutting machine that cuts only A4 size paper and only one paper should be cut at a time.The cost should be less than /-4000 and should be portable.
+Design a paper cutting machine that cuts only A4 size paper and only one paper should be cut at a time.The cost should be less than /-4000 and should be portable .Its run time should not exceed above 2 hours
 
 ## 1.3 Establish functions
 
