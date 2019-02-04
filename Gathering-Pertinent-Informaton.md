@@ -12,7 +12,8 @@
 ## 2.2000's Semi Automatic Paper Cutting Machine
 
 ![](https://4.imimg.com/data4/CU/LE/MY-4048145/semi-automatic-paper-cutting-machine-500x500.jpg)
-                                     fig 2 Semi Automatic paper cutting Machine
+                                    
+                    fig 2 Semi Automatic paper cutting Machine
 
 **Here we propose the design and fabrication of a fully automated paper cutter based on geneva mechanism. Our proposed system cuts paper pieces of equal lengths based on geneva mechanism. System uses a 12V motor in order to drive the entire system. We use a shaft which is directly connected to the motor. This shaft has a connecting rod which is connected to a scissor in order to drive the cutting mechanism for cutting paper. This motor shaft is connected to a sprocket which is in turn connected by a chain to another sprocket. This sprocket is now connected to a genava mechanism wheel. This wheel is used to drive paper feed into the cutter mechanism. Here we use geneva mechanism driven by another connecting z shape rod. This mechanism ensures paper feed of equal length inserted at proper time intervals. System uses a supporting frame that maintains proper coordination between feed and cutting mechanism.**
 
@@ -75,7 +76,7 @@ This machine also works with the help of bluetooth connection.
 When the code is written and compiled, the user can input the required option(measurement or geometry) to be performed. The processing is followed, the output is performed by the output port. 
 ![](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-14-at-11.47.17-AM.png)
 
-                              fig.5 
+                                              fig.6 Aurdino Device
  Hence when paper is fed to the machine, machine receives input via input port or bluetooth and output port signals, the machine cuts the paper accordingly to the input.[6]
 
 
