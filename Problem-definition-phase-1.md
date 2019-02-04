@@ -62,8 +62,8 @@ Design a paper cutting machine that cuts only A4 size paper and only one paper s
 |Sl.No|Functions|
 |-----|---------|
 |1|Intake of paper|
-|2|Cuts paper|
-|3|Interacts|
+|2|Cuts paper(with precise measurements)|
+|3|Interacts(Display)|
 
 
 ## Problem definition version 1.3
