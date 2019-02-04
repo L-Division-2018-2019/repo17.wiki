@@ -28,7 +28,7 @@
 
 ## 4.Die Cutting Machine (Manual)[3]
 
-![](https://www.smarthome.guide/wp-content/uploads/2018/08/Brother-ScanNCut2-Home-and-Hobby-Cutting-Machine-min.jpg)
+![](https://www.smarthome.guide/wp-content/uploads/2018/08/cricut-explore-air-2-min.jpg)
 
                                  fig.4 Die Cutting Machine
 
