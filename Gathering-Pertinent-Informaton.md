@@ -63,7 +63,15 @@ https://www.youtube.com/watch?v=r3qf05HkfT8
 
 ##  Components and sub-components used
 
-![capture](https://user-images.githubusercontent.com/46929651/51988442-b0388a80-24ca-11e9-8924-f79bb77e83c6.PNG)
+|Sl.No|Components used Parts Used|Mechanism,working Principle Identified|Links|
+|-----|--------------------------|--------------------------------------|-----|
+|-|Mechanical or electrical|-|-|
+|1|2Pcs Nema 17 stepper motor|Converting input pulses into Precise defined  positioning, and also producing torque and speed|[stepper motor](http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/stepper-motors/specifications)|
+|2|Aurdino Uno R3| Used to  write and upload computer code to the physical board.|[arduino]( https://learn.sparkfun.com/tuto rials/what-is-an-arduino/all )|
+|3|Expansion Board A4988 Driver| Used to maintain speed, control stepper motors|[expansion board]( http://www.robotpark.com/A4 988-Driver-CNC-ShieldExpansion-Board-for-Arduino )|
+|4|2 Pcs A4988 Stepper Motor Driver|This product is a breakout board for Allegro A4988 DMOS Microstepping Driver with Translator and Overcurrent Protection. This stepper motor driver lets you to operate bipolar stepper motors in full-, half-, quarter-, eighth-, and sixteenthstep modes, with an output drive capacity of up to 35 V and 2 A. |[stepper motor driver]( https://www.google.com/searc h?biw=1366&bih=657&ei=oT RMXLzfOI_d9QPtiJKYDA&q =what+is+2+Pcs+A4988+Step per+Motor+Driver&oq=what+ is+2+Pcs+A4988+Stepper+Mo tor+Driver&gs_l=psyab.3...1844.15024..15850...1.0. .5.560.3556.0j8j5j0j1j1......0.... 1j2..gwswiz.....6..0i71j35i39j0j0i22i30j 33i10._aXLUhlf0CY )|
+|5|Mg90S Metal Gear Servo |It has High output power, with added  strength and durability|[gear servo](strength and durability.  https://engineering.tamu.edu/m edia/4247823/ds-servomg90s.pdf)|
+|6|Benbox|It is a software, which controls the speed, It is used  to define rpm at which the given product has to be run. The software developed by its own team 'BENBOX'. After constantly upgrading the software features improved steadily. The software is mainly used to control the laser engraving machine of 'BENBOX'. After connected upper computer and lower computer, we can use the software for precise control|[benbox software]( file:///C:/Users/RACHNA/Do wnloads/BENBOX%20Softwa re%20Manual.pdf )|
 
                                              Table 1
 
