@@ -1,0 +1,11 @@
+Problem Definition:
+
+Table.1 List of inputs,outputs of the system.
+
+INPUTS|OUTPUTS
+-|-
+1.A4 size paper|1.Paper which is cut
+2.Measurements|2.
+3.Simple Pattern|3.
+4.| |4.
+
