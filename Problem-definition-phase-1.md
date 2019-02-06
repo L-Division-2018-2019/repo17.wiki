@@ -17,13 +17,17 @@
 |8.|Should the machine be interactive?|Yes|objective|
 
 
-### 1.1 Identify clients objectives
+
+***
+## 1.1 Identify clients objectives
 1. Paper should be fed automatically
 1. Paper should be cut according to the clients requirement.
 1. Machine should be able to cut simple patterns.
 1. Machine should be interactive.
 
-1.2 Prioritize the identified design objectives
+
+***
+## 1.2 Prioritize the identified design objectives
 
 |Objectives|Portable|Automatic|Safety|Fast|Score|
 |----------|--------|----|------|----|-----|
@@ -32,7 +36,9 @@
 |Safety|1|1|****|1|3|
 |Fast|0|0|0|****|0|
 
-### Rank of the objectives according to their importance
+
+***
+## Rank of the objectives according to their importance
 |Order|Objectives|
 |-----|----------|
 |1|Safety|
@@ -40,9 +46,11 @@
 |3|Fast|
 |4|Portable|
 
-Problem definition version 1.1
 
-Design a paper cutting machine which is safe to use and feeds the paper automatically and cut simple patterns.It should have a interactive interface and should be fast in functions.
+***
+## Problem definition version 1.1
+
+>### Design a paper cutting machine which is safe to use and feeds the paper automatically and cut simple patterns.It should have a interactive interface and should be fast in functions.
 
 ## 1.2 Identify Constrains
 
@@ -54,9 +62,11 @@ Design a paper cutting machine which is safe to use and feeds the paper automati
 |4|It should be portable|
 |5|It should run for at-least 3 hours|
 
+
+***
 ## Problem definition version 1.2
 
-Design a paper cutting machine that cuts only A4 size paper and only one paper should be cut at a time.The cost should be less than /-4000 and should be portable .Its run time should not exceed above 2 hours.
+>### Design a paper cutting machine that cuts only A4 size paper and only one paper should be cut at a time.The cost should be less than /-4000 and should be portable .Its run time should not exceed above 2 hours.
 
 ## 1.3 Establish functions
 
@@ -67,6 +77,8 @@ Design a paper cutting machine that cuts only A4 size paper and only one paper s
 |3|Interacts(Display)|
 
 
+
+***
 ## Problem definition version 1.3
 
-### Design a paper cutting machine which is safe to use, shockproof and must not have any sharp edges exposed.It should automatically intake the paper,displaying the measurements(given by client),and cuts only one paper at a time.A interactive system should be made which cuts desired patterns only on A4(210 x 297 mm) size paper.The machine should be portable and the cost should not exceed 4000/-and the machine should run atleast for 3 hours.
+>### Design a paper cutting machine which is safe to use(shockproof and must not have any sharp edges exposed).It should automatically intake the paper,displaying the measurements(given by client),and cuts only one paper at a time.An interactive system should be made such that it cuts desired patterns only on A4(210 x 297 mm) size paper.The machine should be portable and the cost should not exceed 4000/-and the machine should run atleast for 3 hours.
