@@ -9,3 +9,9 @@ INPUTS|OUTPUTS
 3.Simple Pattern|3.
 4.| |4.
 
+
+**Black Box Model**
+
+List of Functions 
+
+Intaking the A4 size sheet.
