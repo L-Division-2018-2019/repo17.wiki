@@ -1,4 +1,5 @@
 # Problem Definition:
+Designing an automatic and interactive paper cutting machine, which cuts the paper as per the user requirements and is capable of cutting desired patterns on that paper.This machine accepts A4 size paper and only one paper at a time.The machine is to be designed such that it is portable and cost shouldn't exceed Rs.4000.It should be able to run for atleast 3 hours.It has the functioning of intake of the paper, cutting the paper with precise measurement and desired pattern and being interactive with the clients. 
 
 Table.1 List of inputs,outputs of the system.
 
@@ -11,16 +12,26 @@ Table.1 List of inputs,outputs of the system.
 
 
 # Black Box Model
+                   INPUT                                             OUTPUT
+
+
+               Electrical Energy-->                               -->Mechanical output
+                                               
+                   A4 size paper-->                               -->Paper of desired measurement and pattern     
+                                             
+                       Commands -->                                -->Displayed data
+
+
 
 # List of Functions 
 
-1. >****Asking for the measurement and Patern.****
+1. >****Asking for the measurement and Pattern.****
 1. >****Intaking the A4 size sheet.****
 1. >****Cutting the Paper to the desired Length (Length given by the client).****
 1. >****Cutting simple Patterns on A4 size paper.****
 1. >****Interacting(Displaying the size and pattern).****
 
-                           |Paper Cutting Machine/Robot|
-                           |---------------------------|
+Paper Cutting Machine/Robot|                         
+-|
 ***
 Ineracting
