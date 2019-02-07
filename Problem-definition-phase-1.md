@@ -11,7 +11,7 @@
 |2.|How should the paper be fed?|Automatically|Objective|
 |3.|How many paper should be fed at a time?|One|Constraint|
 |4.|Should the paper be cut according to your requirement?|Yes|Objective|
-|5.|What should be the cost of the machine?|</-4000|Constraint|
+|5.|What should be the cost of the machine?|less than Rs.4000|Constraint|
 |6.|In what patterns should the paper be cut?|Simple patterns?|Objective|
 |7.|should the machine be portable?|yes|Constraint|
 |8.|Should the machine be interactive?|Yes|objective|
@@ -20,7 +20,7 @@
 
 ***
 ## 1.1 Identify clients objectives
-1. Paper should be fed automatically
+1. Paper should be fed automatically.
 1. Paper should be cut according to the clients requirement.
 1. Machine should be able to cut simple patterns.
 1. Machine should be interactive.
@@ -58,9 +58,9 @@
 |-----|----------|
 |1|Only A4 size sheets should be used|
 |2|Only one paper be cut at one time|
-|3|Cost<=4000|
+|3|Cost<= Rs.4000|
 |4|It should be portable|
-|5|It should run for at-least 3 hours|
+|5|It should run for atleast 3 hours|
 
 
 ***
@@ -73,7 +73,7 @@
 |Sl.No|Functions|
 |-----|---------|
 |1|Intake of paper|
-|2|Cuts paper(with precise measurements)|
+|2|Cuts the paper(with precise measurements)|
 |3|Interacts(Display)|
 
 
