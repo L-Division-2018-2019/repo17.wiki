@@ -35,3 +35,17 @@ Paper Cutting Machine/Robot|
 -|
 ***
 Ineracting
+
+
+
+
+
+
+
+                                            Table Morphological Chart
+Function|Mean1|Mean2|Mean3|Mean4
+-|-|-|-|-
+1.Intaking|Manually feeding one paper|Pick and feed rollers|Paper rolls |Placing on cutter's base
+2.Sensing|Optical Sensing|||-
+3.Cutting|Pair of Scissors|Blades|Lasers|Dispensers
+4.Interacting|Motion Sensors|Sound signals|OLED display|Buttons and switches
