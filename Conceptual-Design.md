@@ -20,7 +20,7 @@ Table.1 List of inputs,outputs of the system.
 1. >****Cutting simple Patterns on A4 size paper.****
 1. >****Interacting(Displaying the size and pattern).****
 
-                           Paper Cutting Machine/Robot
-
+                           |Paper Cutting Machine/Robot|
+                           |---------------------------|
 ***
 Ineracting
