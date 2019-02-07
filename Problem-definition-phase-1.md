@@ -4,10 +4,10 @@
 1. Rajath Jingade.
 1. Rajath.P.R.
 
-
+                                  Table 1.Identifying Objectives Constraints and Functions
 |Sl.NO|QUESTIONS|ANSWER|THIS QUESTIONS HELPS THE DESIGNER TO|
 |-----|---------|------|-------------------------------------|
-|1.|What should be the size of the paper?|A4|Identify Constraint|
+|1.|What should be the size of the paper?|A4|Constraint|
 |2.|How should the paper be fed?|Automatically|Objective|
 |3.|How many paper should be fed at a time?|One|Constraint|
 |4.|Should the paper be cut according to your requirement?|Yes|Objective|
@@ -66,7 +66,7 @@
 ***
 ## Problem definition version 1.2
 
->### Design a paper cutting machine that cuts only A4 size paper and only one paper should be cut at a time.The cost should be less than /-4000 and should be portable .Its run time should not exceed above 2 hours.
+>### Design a paper cutting machine that cuts only A4 size paper and only one paper is to be cut at a time.The cost of this machine should be less than Rs.4000 and it should be portable .Its run time should be atleast 3 hours.
 
 ## 1.3 Establish functions
 
@@ -81,4 +81,4 @@
 ***
 ## Problem definition version 1.3
 
->### Design a paper cutting machine which is safe to use(shockproof and must not have any sharp edges exposed).It should automatically intake the paper,displaying the measurements(given by client),and cuts only one paper at a time.An interactive system should be made such that it cuts desired patterns only on A4(210 x 297 mm) size paper.The machine should be portable and the cost should not exceed 4000/-and the machine should run atleast for 3 hours.
+>### Design a paper cutting machine which is safe to use(i.e shockproof and must not have any sharp edges exposed).It should automatically intake the paper,also display the measurements(given by client),and cuts only one paper at a time.An interactive system should be made such that it cuts desired patterns only on A4(210 x 297 mm) size paper.The machine should be portable and the cost should not exceed Rs.4000 and the machine should run atleast for 3 hours.
