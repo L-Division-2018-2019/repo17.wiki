@@ -16,10 +16,10 @@ Designing an automatic and interactive paper cutting machine, which cuts the pap
 
 
                Electrical Energy-->                               -->Mechanical output
-                                               
-                   A4 size paper-->                               -->Paper of desired measurement and pattern     
-                                             
-                       Commands -->                                -->Displayed data
+                                        PAPER      
+                   A4 size paper-->     CUTTING                  -->Paper of desired measurement and pattern     
+                                        MACHINE   
+                       Commands -->                               -->Displayed data
 
 
 
@@ -45,10 +45,10 @@ Ineracting
                                             Table Morphological Chart
 Function|Mean1|Mean2|Mean3|Mean4
 -|-|-|-|-
-1.Intaking|Manually feeding one paper|Pick and feed rollers|Paper rolls |Placing on cutter's base
-2.Sensing|Optical Sensing|||-
-3.Cutting|Pair of Scissors|Blades|Lasers|Dispensers
-4.Interacting|Motion Sensors|Sound signals|OLED display|Buttons and switches
+1._****************Intaking****************_|![](https://cdn.bestadvisor.com/reviews/86/e4/86e43d4e290873a65407792e54b8a78a.jpg)Manually feeding one paper|Pick and feed rollers![fig 1. pick and feed rollers](https://origin2images-rainbowresource.netdna-ssl.com/products/004684.jpg)|Paper rolls |![](https://www.blogdot.tv/wp-content/uploads/2018/06/an-automated-paper-cutter.png)Placing on cutter's base
+2.``Sensing``|Optical Sensing|||-
+3.``Cutting``|![](https://images-na.ssl-images-amazon.com/images/I/71t7UGkz2IL._SL1500_.jpg)Pair of Scissors|![](https://thumbs.dreamstime.com/z/office-paper-cutter-knife-blades-isolated-white-60588467.jpg)Blades|![](https://sc01.alicdn.com/kf/HTB1gjynHXXXXXanXVXXq6xXFXXXU/222546708/HTB1gjynHXXXXXanXVXXq6xXFXXXU.jpg_.webp)Lasers|![](https://5.imimg.com/data5/OS/RC/MY-172068/hand-towel-tissue-paper-dispenser-500x500.jpg)Dispensers
+4.`Interacting`|Motion Sensors|Sound signals|OLED display|Buttons and switches
 
 
 >
