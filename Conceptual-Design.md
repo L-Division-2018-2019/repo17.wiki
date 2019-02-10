@@ -46,7 +46,7 @@ Ineracting
 * > ### Intaking the A4 size paper.
 
 > ## Function 1: Cutting
-* > ### Cutting the paper to the desired measurements.
+* > ### Cutting the paper to the precise measurements.
 * > ### Cutting the paper into simple, required patterns on A4 size paper.         
 
 > ## Function 2: Interacting
@@ -55,14 +55,6 @@ Ineracting
 * > ### Displaying the details of paper which is cut.
 
 ***
-
-                             
-
-
-
-
-
-
 
                                             Table Morphological Chart
 Function|Mean1|Mean2|Mean3|Mean4
