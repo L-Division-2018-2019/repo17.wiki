@@ -38,6 +38,28 @@ Ineracting
 
 
 
+***
+
+# Glass Box representation of system in terms of functional blocks
+
+> ## Function 1: Intaking:
+* > ### Intaking the A4 size paper.
+
+> ## Function 1: Cutting
+* > ### Cutting the paper to the desired measurements.
+* > ### Cutting the paper into simple, required patterns on A4 size paper.         
+
+> ## Function 2: Interacting
+* > ### Asking for the measurements.
+* > ### Accepting the measurements and design patterns on A4 size paper.
+* > ### Displaying the details of paper which is cut.
+
+***
+
+                             
+
+
+
 
 
 
