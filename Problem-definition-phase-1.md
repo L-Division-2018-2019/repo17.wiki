@@ -4,7 +4,7 @@
 1. Rajath Jingade.
 1. Rajath.P.R.
 
-                       Table 1.Identifying Objectives Constraints and Functions
+                       Table 3.Identifying Objectives Constraints and Functions
 |Sl.NO|QUESTIONS|ANSWER|THIS QUESTIONS HELPS THE DESIGNER TO IDENTIFY|
 |-----|---------|------|-------------------------------------|
 |1.|What should be the size of the paper?|A4|Constraint|
