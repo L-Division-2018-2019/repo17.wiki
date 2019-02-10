@@ -67,7 +67,7 @@ https://www.youtube.com/watch?v=r3qf05HkfT8
 
 
 ***
-##  Components and sub-components used
+## Table 1. Components and sub-components used
 
 |Sl.No|Components used Parts Used|Mechanism,working Principle Identified|Links|
 |-----|--------------------------|--------------------------------------|-----|
@@ -79,7 +79,7 @@ https://www.youtube.com/watch?v=r3qf05HkfT8
 |5|Mg90S Metal Gear Servo |It has High output power, with added  strength and durability|[gear servo](strength and durability.  https://engineering.tamu.edu/m edia/4247823/ds-servomg90s.pdf)|
 |6|Benbox|It is a software, which controls the speed, It is used  to define rpm at which the given product has to be run. The software developed by its own team 'BENBOX'. After constantly upgrading the software features improved steadily. The software is mainly used to control the laser engraving machine of 'BENBOX'. After connected upper computer and lower computer, we can use the software for precise control|[benbox software]( file:///C:/Users/RACHNA/Do wnloads/BENBOX%20Softwa re%20Manual.pdf )|
 
-                                             Table 1
+                             
 
 
 
