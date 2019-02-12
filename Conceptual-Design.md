@@ -18,20 +18,18 @@ Designing an automatic and interactive paper cutting machine, which cuts the pap
                  
 
 
-# List of Functions 
-
-1. >****Asking for the measurement and Pattern.****
-1. >****Intaking the A4 size sheet.****
-1. >****Cutting the Paper to the desired Length (Length given by the client).****
-1. >****Cutting simple Patterns on A4 size paper.****
-1. >****Interacting(Displaying the size and pattern).****
-
+List of Functions 
+1. Intake of A4 size paper
+1. Sensing of Paper
+1. Interacting
+1. Cutting
+1. Dispensing
 
 
-***
 
 # Glass Box representation 
 
+![g](https://user-images.githubusercontent.com/46929651/52658153-61561080-2f20-11e9-9a8f-5a63418a15d1.JPG)
 
 
        Table Morphological Chart
