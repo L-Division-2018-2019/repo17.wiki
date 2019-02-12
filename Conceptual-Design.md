@@ -20,10 +20,41 @@ Designing an automatic and interactive paper cutting machine, which cuts the pap
 
 List of Functions 
 1. Intake of A4 size paper
-1. Sensing of Paper
 1. Interacting
 1. Cutting
 1. Dispensing
+
+
+1.Intake of paper
+
+|steps|User actions|System actions|
+|-----|------------|--------------|
+|1|placing the paper|-------------|
+|2|-----------------|Sensing of paper|
+|3|-----------------|Intake of paper|
+
+2.Interacting
+
+
+|Steps|User actions|System actions|
+|-----|------------|--------------|
+|1|--|Ask for pattern and dimensions|
+|2|--|Accept the input|
+|3|--|Display the dimensions and pattern|
+
+
+3.Cutting
+
+|Steps|User actions|System actions|
+|-----|------------|--------------|
+|1|--|Cuts the paper according to the dimensions given by user|
+
+4.Dispensing
+
+|Steps|User action|System actions|
+|-----|-----------|--------------|
+|1|--|Dispense the processed paper|
+
 
 
 
