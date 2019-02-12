@@ -30,7 +30,9 @@ Designing an automatic and interactive paper cutting machine, which cuts the pap
 
 ***
 
-# Glass Box representation of system in terms of functional blocks
+# Glass Box representation 
+
+
 
        Table Morphological Chart
 Function|Mean1|Mean2|Mean3|Mean4
