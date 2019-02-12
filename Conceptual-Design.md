@@ -12,15 +12,10 @@ Designing an automatic and interactive paper cutting machine, which cuts the pap
 
 
 # Black Box Model
-                   INPUT                                             OUTPUT
 
+![blk](https://user-images.githubusercontent.com/46929651/52657383-8ea1bf00-2f1e-11e9-9e08-d25ff4195212.JPG)
 
-               Electrical Energy-->                               -->Mechanical output
-                                        PAPER      
-                   A4 size paper-->     CUTTING                  -->Paper of desired measurement and pattern     
-                                        MACHINE   
-                       Commands -->                               -->Displayed data
-
+                 
 
 
 # List of Functions 
@@ -31,31 +26,12 @@ Designing an automatic and interactive paper cutting machine, which cuts the pap
 1. >****Cutting simple Patterns on A4 size paper.****
 1. >****Interacting(Displaying the size and pattern).****
 
-Paper Cutting Machine/Robot|                         
--|
-***
-Ineracting
-
 
 
 ***
 
 # Glass Box representation of system in terms of functional blocks
 
-> ## Function 1: Intaking:
-* > ### Intaking the A4 size paper.
-
-> ## Function 1: Cutting
-* > ### Cutting the paper to the precise measurements.
-* > ### Cutting the paper into simple, required patterns on A4 size paper.         
-
-> ## Function 2: Interacting
-* > ### Asking for the measurements.
-* > ### Accepting the measurements and design patterns on A4 size paper.
-* > ### Displaying the details of paper which is cut.
-
-***
-
-                                            Table Morphological Chart
+       Table Morphological Chart
 Function|Mean1|Mean2|Mean3|Mean4
 -|-|-|-|-
