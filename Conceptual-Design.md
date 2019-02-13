@@ -71,3 +71,5 @@ Function|Mean1|Mean2|Mean3|Mean4
 3.``Cutting``|![](https://images-na.ssl-images-amazon.com/images/I/71t7UGkz2IL._SL1500_.jpg)Pair of Scissors|![](https://thumbs.dreamstime.com/z/office-paper-cutter-knife-blades-isolated-white-60588467.jpg)Blades|![](https://sc01.alicdn.com/kf/HTB1gjynHXXXXXanXVXXq6xXFXXXU/222546708/HTB1gjynHXXXXXanXVXXq6xXFXXXU.jpg_.webp)Lasers|![](https://www.vichor.com/waterjet-cutting-machines/wp-content/uploads/sites/3/2014/10/Paper-Cutting-141028.jpg)Water jet cutting head
 4.`Interacting`|[Motion Sensors](https://www.google.com/search?q=motion+sensers+for+paper+sensing&oq=motion+sensers+for+paper+sensing&aqs=chrome..69i57.12541j0j7&sourceid=chrome&ie=UTF-8)|Sound signals|![](https://www.rhydolabz.com/images/29/DIS2905.jpg)OLED display|![](https://i5.walmartimages.com/asr/211691d6-e224-437e-8a73-5f901316027d_1.2e06255fd914e22a6b1806b582e5102f.jpeg?odnHeight=450&odnWidth=450&odnBg=FFFFFF)Buttons and switches
 
+
+
