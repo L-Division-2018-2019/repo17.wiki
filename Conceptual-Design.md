@@ -88,6 +88,9 @@ Function|Mean1|Mean2|Mean3|Mean4
 ## Design 2
 ![design2](https://user-images.githubusercontent.com/46929651/52738293-58cf0a00-2ff4-11e9-9b2b-2a48dbfc4667.JPG)
 
+## Design 3
+![design3](https://user-images.githubusercontent.com/46929651/52738410-9d5aa580-2ff4-11e9-8bbc-02893f75c8d6.JPG)
+
 
 
 
