@@ -21,7 +21,7 @@ Designing an automatic and interactive paper cutting machine, which cuts the pap
 List of Functions 
 1. Intake of A4 size paper
 1. Interacting
-1. Cutting
+1. Cutting(with exact dimesions and geometery)
 1. Dispensing
 
 
