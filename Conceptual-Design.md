@@ -93,6 +93,7 @@ Function|Mean1|Mean2|Mean3|Mean4
 
 ## Design 4
 
+![design 4](https://user-images.githubusercontent.com/46929651/52742006-ca12bb00-2ffc-11e9-8d04-e1a6ed500099.JPG)
 
 
 
