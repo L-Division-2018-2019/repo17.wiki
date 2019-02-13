@@ -57,6 +57,14 @@ List of Functions
 
 
 
+## Funtion Tree
+
+
+![fun](https://user-images.githubusercontent.com/46929651/52737340-215f5e00-2ff2-11e9-89a9-5fb7f1e84e3c.JPG)
+
+
+
+
 
 # Glass Box representation 
 
