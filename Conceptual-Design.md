@@ -32,8 +32,9 @@ Design a paper cutting machine which is safe to use(i.e shockproof and must not 
 |Steps|User actions|System actions|
 |-----|------------|--------------|
 |1|--|Ask for pattern and dimensions|
-|2|--|Accept the input|
-|3|--|Display the dimensions and pattern|
+|2|Enter the pattern and dimensions|
+|3|--|Accept the input|-|
+|4|--|Display the dimensions and pattern|
 
 
 ****3.Cutting****
