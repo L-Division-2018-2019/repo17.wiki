@@ -9,7 +9,6 @@ Design a paper cutting machine which is safe to use(i.e shockproof and must not 
 1.One A4 size paper|1.Paper which is cut
 2.Measurements|2.
 3.Simple Pattern|3.
-4.| |4.
 
 
 # Black Box Model
@@ -19,14 +18,14 @@ Design a paper cutting machine which is safe to use(i.e shockproof and must not 
                  
 
 
-List of Functions 
+### List of Functions 
 1. Intake of A4 size paper
 1. Interacting
 1. Cutting
 1. Dispensing
 
 
-1.Intake of paper
+****1.Intake of paper****
 
 |steps|User actions|System actions|
 |-----|------------|--------------|
@@ -34,7 +33,7 @@ List of Functions
 |2|-----------------|Sensing of paper|
 |3|-----------------|Intake of paper|
 
-2.Interacting
+****2.Interacting****
 
 
 |Steps|User actions|System actions|
@@ -44,7 +43,7 @@ List of Functions
 |3|--|Display the dimensions and pattern|
 
 
-3.Cutting
+****3.Cutting****
 
 |Steps|User actions|System actions|
 |-----|------------|--------------|
