@@ -54,7 +54,7 @@ Design a paper cutting machine which is safe to use(i.e shockproof and must not 
 ## Funtion Tree
 
 
-![fun](https://user-images.githubusercontent.com/46929651/52737340-215f5e00-2ff2-11e9-89a9-5fb7f1e84e3c.JPG)
+![new](https://user-images.githubusercontent.com/46929651/52761913-580d9680-303b-11e9-985c-91af9fcb18a4.JPG)
 
 
 
@@ -62,7 +62,7 @@ Design a paper cutting machine which is safe to use(i.e shockproof and must not 
 
 # Glass Box representation 
 
-![g](https://user-images.githubusercontent.com/46929651/52658153-61561080-2f20-11e9-9a8f-5a63418a15d1.JPG)
+
 
 
        Table Morphological Chart
