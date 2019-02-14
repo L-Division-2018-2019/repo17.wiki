@@ -1,5 +1,5 @@
 # Problem Definition:
-
+Design a paper cutting machine which is safe to use(i.e shockproof and must not have any sharp edges exposed).It should automatically intake the paper,also display the measurements(given by client),and cuts only one paper at a time.An interactive system should be made such that it cuts desired patterns only on A4(210 x 297 mm) size paper.The machine should be portable and the cost should not exceed Rs.4000 and the machine should run atleast for 3 hours.
                          Table.1 List of inputs,outputs of the system.
 
 **INPUTS**|**OUTPUTS**
