@@ -79,17 +79,17 @@ Function|Mean1|Mean2|Mean3|Mean4|
 
 
 
-## Design 1
+## Design Idea 1
 ![design1](https://user-images.githubusercontent.com/46929651/52737733-10fbb300-2ff3-11e9-9664-a6feb2b61948.JPG)
                                     
 
-## Design 2
+## Design Idea 2
 ![design2](https://user-images.githubusercontent.com/46929651/52738293-58cf0a00-2ff4-11e9-9b2b-2a48dbfc4667.JPG)
 
-## Design 3
+## Design Idea 3
 ![design3](https://user-images.githubusercontent.com/46929651/52738410-9d5aa580-2ff4-11e9-8bbc-02893f75c8d6.JPG)
 
-## Design 4
+## Design Idea 4
 
 ![design 4](https://user-images.githubusercontent.com/46929651/52742006-ca12bb00-2ffc-11e9-8d04-e1a6ed500099.JPG)
 
