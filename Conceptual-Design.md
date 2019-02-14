@@ -62,6 +62,9 @@ Design a paper cutting machine which is safe to use(i.e shockproof and must not 
 
 # Glass Box representation 
 
+![new2](https://user-images.githubusercontent.com/46929651/52762063-f568ca80-303b-11e9-8222-3dbfa1f7509d.JPG)
+
+
 
 
 
