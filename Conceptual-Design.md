@@ -3,7 +3,7 @@ Design a paper cutting machine which is safe to use(i.e shockproof and must not 
 
 
 ## List of Functions 
-1. Intake of A4 size paper
+1. Feeding of A4 size paper
 1. Interacting
 1. Cutting
 1. Dispensing
