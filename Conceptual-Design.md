@@ -80,7 +80,7 @@ Function|Mean1|Mean2|Mean3|Mean4|
 
 
 ## Design Idea 1
-![design1](https://user-images.githubusercontent.com/46929651/52737733-10fbb300-2ff3-11e9-9664-a6feb2b61948.JPG)
+
                                     
 
 ## Design Idea 2
