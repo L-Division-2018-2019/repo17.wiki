@@ -81,6 +81,7 @@ Function|Mean1|Mean2|Mean3|Mean4|
 
 ## Design Idea 1
 
+![image](https://user-images.githubusercontent.com/46986395/52911282-7b605d80-3256-11e9-83f6-1b10af0e8f89.png)
                                     
 
 ## Design Idea 2
