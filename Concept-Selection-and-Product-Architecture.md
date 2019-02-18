@@ -14,11 +14,11 @@ Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-
 Safety|10|-|D|--|0|
 Automatic|7|0|D|+|--|
-Portability|6|0|D|-|+|
+Portability|6|0|D|0|+|
 Fast|8|+|D|+|-|
 Cost|9|-|D|--|+|
 +Score|40|8|D|15|15|
--Score|0|19|D|44|22||
+-Score|0|19|D|38|22||
 Total|40|-11|D|-29|-7||
 
 ## The best concept selected is Design idea 2
