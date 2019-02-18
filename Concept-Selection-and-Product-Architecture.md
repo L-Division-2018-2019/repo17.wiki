@@ -2,7 +2,7 @@
 ## Weights assigned to prioritized objectives 
 Objectives|Weightage
 -|-
-Safety|10
+Safety|9
 Automatic|7
 Portable|6
 Fast|8
@@ -12,14 +12,14 @@ Cost|9
 ## Pugh chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-
-Safety|10|-|D|-|0|
+Safety|9|-|D|-|0|
 Automatic|7|0|D|+|--|
 Portability|6|0|D|0|+|
 Fast|8|+|D|+|-|
 Cost|9|-|D|--|+|
-+Score|40|8|D|15|15|
--Score|0|19|D|38|22||
-Total|40|-11|D|-23|-7||
++Score|39|8|D|15|15|
+-Score|0|18|D|38|22||
+Total|39|-10|D|-23|-7||
 
 ## The best concept selected is Design idea 2
 
@@ -30,7 +30,7 @@ Total|40|-11|D|-23|-7||
 
 Sl no|Objective|Score Given|Justification|
 -|-|-|-|
-1|Safety|-10|It just works with help of DC motor and is shockproof, but there are sharp blades.
+1|Safety|-9|It just works with help of DC motor and is shockproof, but there are sharp blades.
 2|Automatic|0|It cuts paper when Dc motor is switched on, paper needs to be fed.
 3|Portability|0|It is not easily portable.
 4|Fast|8|It is bit slower compared to other design as shaft has to be first moved, then gears and later blades, which  cut the paper.
@@ -54,7 +54,7 @@ Sl No|Objective|Score Given|Justification
 
 Sl no|Objective|Score Given|Justification
 -|-|-|-
-1|Safety|-10|Because of intense IR radiations which is not present in the datum.|
+1|Safety|-9|Because of intense IR radiations which is not present in the datum.|
 2|Automatic|7|As the whole system runs automatically with the help of technological and hardware system.|
 3|Portability|0|It is same as that of the datum|. 
 4|Fast|8|As it uses the IR radiations and does not involve any cutting mechanisum as such as blades|
