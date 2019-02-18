@@ -73,6 +73,11 @@ Sl no|Objective|Score Given|Justification
 5|Cost|9|It is not so expensive as items are easily available|
 
 
+
+
+
+## Clustering of subfunctions
+
 ### 1.Interaction
 ![flowchart1](https://user-images.githubusercontent.com/46929651/52914399-b1045580-32ed-11e9-9c49-1dad8cb185d1.JPG)
 
