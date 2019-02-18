@@ -51,11 +51,11 @@ Design Idea 3|Objective|Score Given|Justification
 
 Design Idea 4|Objective|Score Given|Justification
 -|-|-|-
-1|Safety||It just works with help of DC motor and is shockproof, but there are sharp blades.
--|Automatic||It cuts paper when Dc motor is switched on, paper needs to be fed.
--|Portability||It is not easily portable.
--|Fast||It is bit slower compared to other design as shaft has to be first moved, then gears and later blades, which  cut the paper.
--|Cost||It is expensive since it has parts like gears shafts and chain.
+1|Safety||It uses sharp blade|
+-|Automatic||It cuts paper when Dc motor is switched on paper needs to be fed.|
+-|Portability||It is portable|
+-|Fast||It is slow in process|
+-|Cost||It is not so expensive as items are easily available|
 
 
 ### 1.Interaction
