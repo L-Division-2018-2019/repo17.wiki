@@ -35,9 +35,9 @@ Design Idea 1|Objective|Score Given|Justification
 
 Design Idea 2|Objective|Score Given|Justification
 -|-|-|-
-1|Safety|D|It just works with help of DC motor and is shockproof.
+1|Safety|D|It just works with help of DC motor and is shockproof, but there are sharp blades.
 2|Automatic|D|It cuts paper when Dc motor is switched on, paper needs to be fed.
-3|Portability|D|It is easily portable.
+3|Portability|D|It is not easily portable.
 4|Fast|D|It is bit slower compared to other design as shaft has to be first moved, then gears and later blades, which  cut the paper.
 5|Cost|D|It is expensive since it has parts like gears shafts and chain.
 
@@ -82,25 +82,25 @@ Design Idea 4|Objective|Score Given|Justification
 
 |-|Subsystem 2|Subsystem 3|
 |-|-----------|-----------|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|Energy Interaction|-|-|
+|Data Interaction|yes||
+|Material Interaction|-|-|
+|Spatial Interaction|-|-|
 
 ### Subsystem 2
 
 |-|Subsystem 1|Subsystem 3|
 |-|-----------|-----------|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|Energy Interaction|-|-|
+|Data Interaction|yes|yes|
+|Material Interaction|-|-|
+|Spatial Interaction||--|
 
 ### Subsystem 3
 
 |-|Subsystem 1|Subsystem 2|
 |-|-----------|-----------|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|Energy Interaction|-|-|
+|Data Interaction|-|yes|
+|Material Interaction|yes|-|
+|Spatial Interaction|yes|-|
