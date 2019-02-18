@@ -114,7 +114,7 @@ Sl no|Objective|Score Given|Justification
 |Energy Interaction|-|-|
 |Data Interaction|yes|yes|
 |Material Interaction|-|-|
-|Spatial Interaction|-|-|
+|Spatial Interaction|yes|-|
 
 ### Subsystem 3
 
