@@ -83,7 +83,7 @@ Sl no|Objective|Score Given|Justification
 
 
 ### 2.Cutting
-![flowchart2](https://user-images.githubusercontent.com/46929651/52914401-b2358280-32ed-11e9-8a84-1169fb12df1d.JPG)
+![]([ ![image](https://user-images.githubusercontent.com/46986395/52969522-7fc76c00-3365-11e9-85c5-cfa080faa768.png) ](url))
 
 
 ### 3.Dispensing
