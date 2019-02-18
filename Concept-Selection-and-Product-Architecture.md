@@ -25,7 +25,9 @@ Total|40|-11|D|-23|-7||
 
 
 ## Justification of Pugh chart
-Design Idea 1| 
+
+### Design Idea 1
+
 Sl no|Objective|Score Given|Justification
 -|-|-|-|-
 1|1|Safety|-10|It just works with help of DC motor and is shockproof, but there are sharp blades.
@@ -33,7 +35,11 @@ Sl no|Objective|Score Given|Justification
 3|Portability|0|It is not easily portable.
 4|Fast|8|It is bit slower compared to other design as shaft has to be first moved, then gears and later blades, which  cut the paper.
 5|Cost|-9|It is expensive since it has parts like gears shafts and chain.
-Design Idea 2
+
+
+### Design Idea 2
+
+
 Sl No|Objective|Score Given|Justification
 -|-|-|-
 1|Safety|D|It just works with help of DC motor and is shockproof, but there are sharp blades.
@@ -43,7 +49,9 @@ Sl No|Objective|Score Given|Justification
 5|Cost|D|It is affordable since all parts are easily available with moderate cost.
 
 
-Design Idea 3
+### Design Idea 3
+
+
 Sl no|Objective|Score Given|Justification
 -|-|-|-
 1|Safety|-10|Because of intense IR radiations which is not present in the datum.|
@@ -53,7 +61,9 @@ Sl no|Objective|Score Given|Justification
 5|Cost|-18|As the system involves the intense IR radiation and safety required is high when compared to that of datum|
 
 
-Design Idea 4
+### Design Idea 4
+
+
 Sl no|Objective|Score Given|Justification
 -|-|-|-
 1|Safety|0|It uses sharp blade|
@@ -88,7 +98,7 @@ Sl no|Objective|Score Given|Justification
 |-|Subsystem 2|Subsystem 3|
 |-|-----------|-----------|
 |Energy Interaction|-|-|
-|Data Interaction|yes||
+|Data Interaction|yes|-|
 |Material Interaction|-|-|
 |Spatial Interaction|-|-|
 
@@ -99,7 +109,7 @@ Sl no|Objective|Score Given|Justification
 |Energy Interaction|-|-|
 |Data Interaction|yes|yes|
 |Material Interaction|-|-|
-|Spatial Interaction||--|
+|Spatial Interaction|-|-|
 
 ### Subsystem 3
 
