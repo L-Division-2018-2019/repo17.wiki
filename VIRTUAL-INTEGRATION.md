@@ -1,8 +1,11 @@
-**IMAGE ASSEMBLY OF ENTIRE SYSTEM**
+A]**IMAGE ASSEMBLY OF ENTIRE SYSTEM**
 
 
-**Flow Chart Of Entire System**
+B]**Flow Chart Of Entire System**
 
 ![IMG-20190311-WA0001](https://user-images.githubusercontent.com/47173781/56866201-4578eb80-69f4-11e9-8a8b-ac8713cd4ec5.jpg)
 
-**Circuit Diagram Of Entire System**
+C]**Circuit Diagram Of Entire System**
+
+![Capture](https://user-images.githubusercontent.com/47173781/56866297-36466d80-69f5-11e9-9cb4-93bdaf288254.PNG)
+
