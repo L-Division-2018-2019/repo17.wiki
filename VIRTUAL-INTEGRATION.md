@@ -1,8 +1,7 @@
 A]**IMAGE ASSEMBLY OF ENTIRE SYSTEM**
 
-![](https://user-images.githubusercontent.com/47173781/56867231-a4446200-6a00-11e9-8cbe-5db866105307.JPG)
 
-
+![](https://user-images.githubusercontent.com/47173781/56867295-29c81200-6a01-11e9-89a0-44070172f4d4.JPG)
 
 B]**Flow Chart Of Entire System**
 
