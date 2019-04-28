@@ -1,0 +1,47 @@
+## BUILDING PHASE
+_**Subsystem Name**_ : Base and Roller Mechanism with ir sensor detection
+## Fabrication Plan 
+* IR sensor is used to detect the paper is placed before the roller. Roller with two rods are fixed at one end of the wooden base. Roller is clamped horizontally by wooden holders at the sides of base.  DC motor is attached to one rod of the roller helps in the intake of  the paper.
+## Interaction aspect details
+* There is interaction between IR sensor and DC motor. When the IR sensor detects the Paper, then DC motor starts which rotate one rod of the roller.
+## Program
+
+void setup()
+ {
+
+  Serial.begin(9600);
+
+  pinMode(10,INPUT);  //IR sensor
+
+  pinMode(11,OUTPUT);  //DC motor
+
+  pinMode(12,OUTPUT);  //DC motor
+
+}
+
+void loop() 
+
+{
+
+if(digitalRead(10)==HIGH)
+
+{
+  digitalWrite(11,HIGH);
+
+  digitalWrite(12,LOW);
+
+}
+
+else
+
+{
+
+  digitalWrite(11,HIGH);
+
+  digitalWrite(12,HIGH);
+
+}
+
+    delay(1000);
+
+}
