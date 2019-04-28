@@ -7,4 +7,5 @@
 * ******[Concept Design and Product Architecture](https://github.com/L-Division-2018-2019/repo17/wiki/Concept-Selection-and-Product-Architecture)******
 * ****[References](https://github.com/L-Division-2018-2019/repo17/wiki/References)****
 * ****[Virtual Implementation](https://github.com/L-Division-2018-2019/repo17/wiki/VIRTUAL-IMPLEMENTATION)****
+* ****[Virtual Integration](https://github.com/L-Division-2018-2019/repo17/wiki/VIRTUAL-INTEGRATION)****
 * ****[Sprint 1](https://github.com/L-Division-2018-2019/repo17/wiki/Sprint1)****
