@@ -1,5 +1,5 @@
 ## BUILDING PHASE
-_**Subsystem Name**_ : Base and Roller Mechanism with ir sensor detection
+### _**Subsystem Name**_ : Base and Roller Mechanism with ir sensor detection
 ## Fabrication Plan 
 * IR sensor is used to detect the paper is placed before the roller. Roller with two rods are fixed at one end of the wooden base. Roller is clamped horizontally by wooden holders at the sides of base.  DC motor is attached to one rod of the roller helps in the intake of  the paper.
 ## Interaction aspect details
@@ -48,3 +48,5 @@ else
 
 ## Built Subsyatem
 ![image](https://user-images.githubusercontent.com/46986395/56867487-9cea6d80-699a-11e9-926e-60c6f05fb387.png)
+
+Roller Mechanism
