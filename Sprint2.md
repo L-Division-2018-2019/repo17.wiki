@@ -192,5 +192,4 @@ void loop()
 
 ## Build Subsystem photo
 
-![](![image](https://user-images.githubusercontent.com/46986395/56867349-08cbd680-6999-11e9-83c1-2b20464a4118.png))
-
+![image](https://user-images.githubusercontent.com/46986395/56867429-fd2cdf80-6999-11e9-89f9-c1f5f9c135de.png)
