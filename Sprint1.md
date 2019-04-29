@@ -46,7 +46,13 @@ else
 
 }
 
-## Built Subsyatem
+## Built Subsystem
 ![image](https://user-images.githubusercontent.com/46986395/56867487-9cea6d80-699a-11e9-926e-60c6f05fb387.png)
 
 Roller Mechanism
+
+# TESTING PHASE
+
+## Functionality test report
+
+When IR sensor detects the paper then DC motor starts. One rod of the roller rotates in anticlockwise direction and paper is fed inside the roller and when paper completely moves IR sensor do not detect the paper DC motor stops.
