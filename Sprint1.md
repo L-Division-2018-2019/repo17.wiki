@@ -47,7 +47,7 @@ else
 }
 
 ## Built Subsystem
-![image](https://user-images.githubusercontent.com/46986395/56867487-9cea6d80-699a-11e9-926e-60c6f05fb387.png)
+
 
 Roller Mechanism
 
