@@ -166,9 +166,8 @@ void loop()
 
 ## Built Subsystem photo
 
-![image](https://user-images.githubusercontent.com/46986395/56867429-fd2cdf80-6999-11e9-89f9-c1f5f9c135de.png)   
+![image](https://user-images.githubusercontent.com/46986395/56881965-f7c1aa80-6a16-11e9-8129-3491ce877f85.png)
 
-![image](https://user-images.githubusercontent.com/46986395/56867594-b63fe980-699b-11e9-8764-c867ccc47dff.png)
 
 
 # TESTING PHASE
