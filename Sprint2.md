@@ -89,34 +89,6 @@ void loop()
 
     delay(3000);
 
-    if(data=='T')
-
-    {
-
-
-    digitalWrite(2,LOW);
-
-     for(int x = 0; x < 1200; x++)//one motor in opposite direction;diagonal
-
-  {
-
-    digitalWrite(3,LOW);
-
-    delayMicroseconds(577); 
-
-    digitalWrite(3,HIGH); 
-
-    delayMicroseconds(577);   
-
-    }
-
-    }
-    delay(3000);
-
-    if(data=='R')
-
-    {
-
       digitalWrite(4,HIGH);
 
       digitalWrite(2,LOW);
@@ -141,8 +113,7 @@ void loop()
 
     delayMicroseconds(577);   
 
-    }
-
+  
     delay(2000);
 
     digitalWrite(2,HIGH);//X direction
@@ -200,4 +171,6 @@ void loop()
 ![image](https://user-images.githubusercontent.com/46986395/56867594-b63fe980-699b-11e9-8764-c867ccc47dff.png)
 
 
-H-bot Mechanism
+# TESTING PHASE
+## Functionality testing.
+Paper is to be cut in Square or rectangular shape. As the nema 17 stepper motors gets on driving pulleys rotates and driven pulleys rotates according to requirements. Accordingly stepper motor moves the blade and cuts the paper.
