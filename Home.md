@@ -10,5 +10,5 @@
 * ****[Virtual Integration](https://github.com/L-Division-2018-2019/repo17/wiki/VIRTUAL-INTEGRATION)****
 * ****[Sprint 1](https://github.com/L-Division-2018-2019/repo17/wiki/Sprint1)****
 * ****[Sprint 2](https://github.com/L-Division-2018-2019/repo17/wiki/Sprint2)****
-* 
+* ****[Integrated prototype](https://github.com/L-Division-2018-2019/repo17/wiki/Integrated-Prototype)****
 * ****[Abstract](https://github.com/L-Division-2018-2019/repo17/wiki/Abstract)****
