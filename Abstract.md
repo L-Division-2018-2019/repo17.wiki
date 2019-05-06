@@ -1,0 +1,1 @@
+The problem identified is that, there is a need of paper cutting bot which is capable of cutting paper in simple geometric shapes. A prototype is to be made to solve this problem. Four different prototypes and designs were identified which are feasible and one among the four was selected as the best one and which is more feasible and 
